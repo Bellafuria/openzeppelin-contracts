@@ -120,3 +120,14 @@ OpenZeppelin Contracts is released under the [MIT License](LICENSE).
 ## Legal
 
 Your use of this Project is governed by the terms found at www.openzeppelin.com/tos (the "Terms").
+
+---
+
+## My Learning Fork by Bellafuria 🚀
+
+This is my personal fork for learning Solidity and Git workflow in preparation for building on Base.
+
+### My contributions:
+- Added practice comment in `contracts/token/ERC20/ERC20.sol`:
+  ```solidity
+  // My first fork for Base!  Bellafuria
